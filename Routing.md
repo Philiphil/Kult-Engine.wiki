@@ -1,6 +1,6 @@
 How to use k\router
 
-Router will soon be rewrite, compatibility with current rooter will be 100%
+Router will soon be rewrite, compatibility with current rooter should be 100%
 
 k\router is the rest class,
 in order to include it, use k\invoker::require_basics();
