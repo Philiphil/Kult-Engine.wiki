@@ -1,3 +1,4 @@
+#old   
 #Invoking.
 The purpose of www\invoker.class.php is to allow every page accessible by a user to use kult engine's features.  
 In order to do that, you have to use one of invoker's invoking function.
