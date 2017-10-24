@@ -32,10 +32,9 @@ require_basics is the standard way to start KE, if it worked, you can try kult_e
 
 ##test.php
 ```
-include 'invoker.class.php';
+include '../config.php';
 use kult_engine as k;
 k\invoker::require_basics();
-k\hello();
 ```
 
 
